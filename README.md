@@ -1,4 +1,4 @@
-# こんにちは
+# こんにちは 👋
 
 ## 🔭 取り組んでいるもの
 
@@ -6,15 +6,16 @@
 
 | 名称 | 概要 |
 | --- | --- |
-| [NeoUtl](https://github.com/TeamNeoUtl/NeoUtl) | 動画編集ソフト |
-| [Madoka Launcher](https://github.com/TeamNeoUtl/Madoka-Launcher) | AviUtl / YMM4 向けのランチャー |
+| [NeoUtl](https://github.com/zexero/neoutl) | 動画編集ソフト |
+| [Madoka Launcher](https://github.com/zexero/madoka) | AviUtl / YMM4 向けのランチャー |
+| [ngpu](https://github.com/zexero/ngpu) | Slang ベースの GPU API ラッパー |
 
 ### 非公開
 
 | 名称 | 概要 |
 | --- | --- |
-| [contixion](https://github.com/TeamNeoUtl/contixion) | GUI |
-| [Artisan MOD Loader](https://github.com/TeamNeoUtl/Artisan-MOD-Loader) | AviUtl / YMM4 向けの共通 API 実装 |
+| [contixion](https://github.com/zexero/contixion) | GUI |
+| [Artisan MOD Loader](https://github.com/zexero/artisan) | AviUtl / YMM4 向けの共通 API 実装 |
 
 ## 🌱 学んでいるもの
 
@@ -24,6 +25,7 @@
 | WGSL | NeoUtl や contixion のコア |
 | Slang | NeoUtl のエフェクトやオブジェクト |
 | C++ | Rust ではやりにくいことに |
+| C | ほぼ FFmpeg 専用 |
 | Qt6 | 最終兵器 |
 
 ## 📫 連絡先
