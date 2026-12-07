@@ -6,16 +6,16 @@
 
 | 名称 | 概要 |
 | --- | --- |
-| [NeoUtl](https://github.com/zexero/neoutl) | 動画編集ソフト |
-| [Madoka Launcher](https://github.com/zexero/madoka) | AviUtl / YMM4 向けのランチャー |
-| [ngpu](https://github.com/zexero/ngpu) | Slang ベースの GPU API ラッパー |
+| [NeoUtl](https://github.com/zexium-org/neoutl) | 動画編集ソフト |
+| [Madoka Launcher](https://github.com/zexium-org/madoka) | AviUtl / YMM4 向けのランチャー |
+| [ngpu](https://github.com/zexium-org/ngpu) | Slang ベースの GPU API ラッパー |
 
 ### 非公開
 
 | 名称 | 概要 |
 | --- | --- |
-| [contixion](https://github.com/zexero/contixion) | GUI |
-| [Artisan MOD Loader](https://github.com/zexero/artisan) | AviUtl / YMM4 向けの共通 API 実装 |
+| [contixion](https://github.com/zexium-org/contixion) | GUI |
+| [Artisan MOD Loader](https://github.com/zexium-org/artisan) | AviUtl / YMM4 向けの共通 API 実装 |
 
 ## 🌱 学んでいるもの
 
