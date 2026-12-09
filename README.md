@@ -6,7 +6,7 @@
 
 | 名称 | 概要 |
 | --- | --- |
-| [NeoUtl](https://github.com/zexium-org/neoutl) | 動画編集ソフト |
+| [Zexium](https://github.com/zexium-org/zexium) | 動画編集ソフト |
 | [Madoka Launcher](https://github.com/zexium-org/madoka) | AviUtl / YMM4 向けのランチャー |
 | [ngpu](https://github.com/zexium-org/ngpu) | Slang ベースの GPU API ラッパー |
 
